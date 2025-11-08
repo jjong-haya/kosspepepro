@@ -1,1 +1,156 @@
-/* Add styles here */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #f7f9fa;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+#app {
+    max-width: 480px;
+    margin: 0 auto;
+    background-color: #fff;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    transition: max-width 0.4s ease; /* Smooth transition for responsiveness */
+}
+
+#character-selection {
+    padding: 20px;
+    box-sizing: border-box;
+    padding-top: 40px;
+    overflow-y: auto; /* Enable scrolling */
+}
+
+
+.header-title {
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Mobile-First: Single-Column Vertical Character Card */
+.character-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.character-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 10px 10px 10px rgba(0,0,0,0.2);
+    text-align: center;
+    padding: 15px;
+    border: 1px solid rgb(212, 212, 212);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.character-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.profile-image {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid rgb(212, 212, 212);
+    cursor: pointer;
+    display: block;
+}
+
+.profile-name {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 15px 0;
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+
+.chat-button {
+    width: 100%;
+    height: fit-content;
+    padding: 15px;
+    border: 1px solid rgb(212, 212, 212);
+    border-radius: 8px;
+    background-color: #3898ff;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.chat-button:hover {
+    background-color: #0056b3;
+}
+
+/* Tablet: Two-Column Layout */
+@media (min-width: 768px) {
+    #app {
+        max-width: 800px;
+    }
+
+    .character-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+}
+
+/* Desktop: Four-Column Layout */
+@media (min-width: 1200px) {
+    #app {
+        max-width: 1400px; /* Widen container for 4 columns */
+    }
+
+    .character-list {
+        grid-template-columns: repeat(4, 1fr); /* Four columns */
+        gap: 30px;
+    }
+
+    .profile-image {
+        height: 300px; /* Adjust image height for the wider layout */
+    }
+}
+
+
+/* Image Zoom Modal */
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 100; 
+    padding-top: 60px; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    overflow: auto; 
+    background-color: rgba(0,0,0,0.9);
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 700px;
+    animation-name: zoom;
+    animation-duration: 0.3s;
+}
+
+@keyframes zoom {
+    from {transform:scale(0)}
+    to {transform:scale(1)}
+}
+
+.close-modal {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}

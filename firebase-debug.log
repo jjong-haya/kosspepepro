@@ -1,0 +1,205 @@
+[debug] [2025-11-06T16:20:25.249Z] ----------------------------------------------------------------------
+[debug] [2025-11-06T16:20:25.252Z] Command:       /nix/store/qds3rzxwqrkvhzjxgcb95d2qx4sd9b1l-nodejs-20.11.1/bin/node /home/user/.global_modules/bin/firebase deploy
+[debug] [2025-11-06T16:20:25.252Z] CLI Version:   14.24.0
+[debug] [2025-11-06T16:20:25.253Z] Platform:      linux
+[debug] [2025-11-06T16:20:25.253Z] Node Version:  v20.11.1
+[debug] [2025-11-06T16:20:25.253Z] Time:          Thu Nov 06 2025 16:20:25 GMT+0000 (Coordinated Universal Time)
+[debug] [2025-11-06T16:20:25.253Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-11-06T16:20:25.829Z] Checked if tokens are valid: true, expires at: 1762449040948
+[debug] [2025-11-06T16:20:25.830Z] Checked if tokens are valid: true, expires at: 1762449040948
+[debug] [2025-11-06T16:20:25.837Z] >>> [apiv2][query] GET https://monospace-pa.googleapis.com/v1/workspaces/kosstest-88097608 [none]
+[debug] [2025-11-06T16:20:26.992Z] <<< [apiv2][status] GET https://monospace-pa.googleapis.com/v1/workspaces/kosstest-88097608 200
+[debug] [2025-11-06T16:20:26.992Z] <<< [apiv2][body] GET https://monospace-pa.googleapis.com/v1/workspaces/kosstest-88097608 {"workspaceId":"kosstest-88097608","name":"kossTest","workspaceRedirectUrl":"firebase-kosstest-1762438180592.cluster-ubrd2huk7jh6otbgyei4h62ope.cloudworkstations.dev","status":"WORKSPACE_STATUS_RUNNING","lastAccessDatetime":"2025-11-06T16:19:15.458811Z","workspaceTemplate":"WORKSPACE_TEMPLATE_BLANK_WEB","owner":"SELF","serviceAccountEmail":"msp-4306647673938745097@monospace-per-ws-sa-8.iam.gserviceaccount.com","enableNix":true,"ownerEmail":"jongha0315@kookmin.ac.kr","workspaceImageUrl":"https://www.gstatic.com/monospace/231115/logo_html.svg","templateArgs":"{\"__agentic_workspace\":true}","templateRepoUrl":"file:///usr/local/monospace/templates/public/blank-web","workstationAccessToken":"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2Nsb3VkLmdvb2dsZS5jb20vd29ya3N0YXRpb25zIiwiYXVkIjoiZmlyZWJhc2Uta29zc3Rlc3QtMTc2MjQzODE4MDU5Mi5jbHVzdGVyLXVicmQyaHVrN2poNm90Ymd5ZWk0aDYyb3BlLmNsb3Vkd29ya3N0YXRpb25zLmRldiIsImlhdCI6MTc2MjQ0NjAyNiwiZXhwIjoxNzYyNTMyNDI2fQ.othZDmudaJ0eQGqQJp-cM7XUcxD9ieZXcgqwhqvD3GXAgfbnlbvprdZnTd9WHS5mD4-ssXPdjPp1PQRHVqChIZvzriWDP0eUZFzfDJe9Ifdbpl6TEAPqVtwWbAxBd7s_VVbruZ7rNtjPmbNRWMtT4EApSv0TMwAtfjCAMs_QOuWVj3_2SjvsqE6pfQggH_gczSMqExik1niu5ZVB93ap5CHIatuosakoHZTKPWL-BsUOY_-7mmrBP80ML7WszP1d0dyzXYf0TYay7McXjCi26C-WTlznv7rpFjkPNv8e-0z-8NZVIeJctMmJq2XSQRWY2FZvpETEMtrSYURggPodSw","firebaseProjectId":"kosstest-88097608-4ed67"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-07T09:39:44.115Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-07T09:39:44.116Z] > authorizing via signed-in user (jongha0315@kookmin.ac.kr)
+[debug] [2025-11-07T09:39:44.127Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.127Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.129Z] > refreshing access token with scopes: []
+[debug] [2025-11-07T09:39:44.132Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-07T09:39:44.132Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.136Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.136Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.137Z] > refreshing access token with scopes: []
+[debug] [2025-11-07T09:39:44.137Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-07T09:39:44.137Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.140Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.140Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.140Z] > refreshing access token with scopes: []
+[debug] [2025-11-07T09:39:44.141Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-07T09:39:44.141Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.144Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.144Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.145Z] > refreshing access token with scopes: []
+[debug] [2025-11-07T09:39:44.145Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-07T09:39:44.145Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.147Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.147Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.147Z] > refreshing access token with scopes: []
+[debug] [2025-11-07T09:39:44.148Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-07T09:39:44.148Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.149Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.149Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.149Z] > refreshing access token with scopes: []
+[debug] [2025-11-07T09:39:44.150Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-07T09:39:44.150Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.160Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.160Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.160Z] > refreshing access token with scopes: []
+[debug] [2025-11-07T09:39:44.160Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-07T09:39:44.160Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.162Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.162Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.162Z] > refreshing access token with scopes: []
+[debug] [2025-11-07T09:39:44.163Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-07T09:39:44.163Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.165Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-07T09:39:44.165Z] > authorizing via signed-in user (jongha0315@kookmin.ac.kr)
+[debug] [2025-11-07T09:39:44.166Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.166Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.166Z] > refreshing access token with scopes: []
+[debug] [2025-11-07T09:39:44.166Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-07T09:39:44.166Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.169Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.170Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.170Z] > refreshing access token with scopes: []
+[debug] [2025-11-07T09:39:44.170Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-07T09:39:44.170Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.173Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.173Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.173Z] > refreshing access token with scopes: []
+[debug] [2025-11-07T09:39:44.173Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-07T09:39:44.173Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.175Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.175Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.175Z] > refreshing access token with scopes: []
+[debug] [2025-11-07T09:39:44.176Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-07T09:39:44.176Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.178Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.178Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.178Z] > refreshing access token with scopes: []
+[debug] [2025-11-07T09:39:44.178Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-07T09:39:44.178Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.180Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.180Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.180Z] > refreshing access token with scopes: []
+[debug] [2025-11-07T09:39:44.180Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-07T09:39:44.180Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.183Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.183Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.183Z] > refreshing access token with scopes: []
+[debug] [2025-11-07T09:39:44.183Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-07T09:39:44.183Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.185Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.185Z] Checked if tokens are valid: false, expires at: 1762449040948
+[debug] [2025-11-07T09:39:44.185Z] > refreshing access token with scopes: []
+[debug] [2025-11-07T09:39:44.185Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-07T09:39:44.185Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.317Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-07T09:39:44.318Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.370Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-11-07T09:39:44.370Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/koss-67834
+[debug] [2025-11-07T09:39:44.373Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-07T09:39:44.373Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.384Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-11-07T09:39:44.384Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/koss-67834
+[debug] [2025-11-07T09:39:44.386Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-07T09:39:44.386Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.398Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/fcm.googleapis.com [none]
+[debug] [2025-11-07T09:39:44.398Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/fcm.googleapis.com x-goog-quota-user=projects/koss-67834
+[debug] [2025-11-07T09:39:44.401Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-07T09:39:44.401Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.414Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-07T09:39:44.414Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/koss-67834
+[debug] [2025-11-07T09:39:44.461Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-07T09:39:44.461Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.473Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseremoteconfig.googleapis.com [none]
+[debug] [2025-11-07T09:39:44.474Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseremoteconfig.googleapis.com x-goog-quota-user=projects/koss-67834
+[debug] [2025-11-07T09:39:44.476Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-07T09:39:44.476Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.488Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firestore.googleapis.com [none]
+[debug] [2025-11-07T09:39:44.488Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firestore.googleapis.com x-goog-quota-user=projects/koss-67834
+[debug] [2025-11-07T09:39:44.490Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-07T09:39:44.490Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.500Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/fcm.googleapis.com [none]
+[debug] [2025-11-07T09:39:44.501Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/fcm.googleapis.com x-goog-quota-user=projects/koss-67834
+[debug] [2025-11-07T09:39:44.503Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-07T09:39:44.504Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.514Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseremoteconfig.googleapis.com [none]
+[debug] [2025-11-07T09:39:44.514Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseremoteconfig.googleapis.com x-goog-quota-user=projects/koss-67834
+[debug] [2025-11-07T09:39:44.515Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-07T09:39:44.516Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.526Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseio.com [none]
+[debug] [2025-11-07T09:39:44.527Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseio.com x-goog-quota-user=projects/koss-67834
+[debug] [2025-11-07T09:39:44.528Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-07T09:39:44.529Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.540Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/identitytoolkit.googleapis.com [none]
+[debug] [2025-11-07T09:39:44.540Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/identitytoolkit.googleapis.com x-goog-quota-user=projects/koss-67834
+[debug] [2025-11-07T09:39:44.542Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-07T09:39:44.542Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.553Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-07T09:39:44.553Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/koss-67834
+[debug] [2025-11-07T09:39:44.581Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-07T09:39:44.581Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.592Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/storage.googleapis.com [none]
+[debug] [2025-11-07T09:39:44.592Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/storage.googleapis.com x-goog-quota-user=projects/koss-67834
+[debug] [2025-11-07T09:39:44.593Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-07T09:39:44.594Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.605Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseio.com [none]
+[debug] [2025-11-07T09:39:44.605Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseio.com x-goog-quota-user=projects/koss-67834
+[debug] [2025-11-07T09:39:44.611Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-07T09:39:44.611Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.623Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/identitytoolkit.googleapis.com [none]
+[debug] [2025-11-07T09:39:44.623Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/identitytoolkit.googleapis.com x-goog-quota-user=projects/koss-67834
+[debug] [2025-11-07T09:39:44.626Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-07T09:39:44.626Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.638Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/storage.googleapis.com [none]
+[debug] [2025-11-07T09:39:44.638Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/storage.googleapis.com x-goog-quota-user=projects/koss-67834
+[debug] [2025-11-07T09:39:44.654Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-07T09:39:44.654Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T09:39:44.668Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firestore.googleapis.com [none]
+[debug] [2025-11-07T09:39:44.668Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firestore.googleapis.com x-goog-quota-user=projects/koss-67834
+[debug] [2025-11-07T09:39:45.471Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/fcm.googleapis.com 200
+[debug] [2025-11-07T09:39:45.471Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/fcm.googleapis.com [omitted]
+[debug] [2025-11-07T09:39:45.479Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-11-07T09:39:45.479Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-11-07T09:39:45.495Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-11-07T09:39:45.496Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-11-07T09:39:45.501Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/cloudfunctions.googleapis.com 200
+[debug] [2025-11-07T09:39:45.501Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-11-07T09:39:45.599Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/fcm.googleapis.com 200
+[debug] [2025-11-07T09:39:45.600Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/fcm.googleapis.com [omitted]
+[debug] [2025-11-07T09:39:45.611Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseremoteconfig.googleapis.com 200
+[debug] [2025-11-07T09:39:45.612Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseremoteconfig.googleapis.com [omitted]
+[debug] [2025-11-07T09:39:45.626Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firestore.googleapis.com 200
+[debug] [2025-11-07T09:39:45.626Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firestore.googleapis.com [omitted]
+[debug] [2025-11-07T09:39:45.627Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseio.com 403
+[debug] [2025-11-07T09:39:45.627Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseio.com [omitted]
+[debug] [2025-11-07T09:39:45.638Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseremoteconfig.googleapis.com 200
+[debug] [2025-11-07T09:39:45.639Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseremoteconfig.googleapis.com [omitted]
+[debug] [2025-11-07T09:39:45.660Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseio.com 403
+[debug] [2025-11-07T09:39:45.660Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firebaseio.com [omitted]
+[debug] [2025-11-07T09:39:45.682Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/cloudfunctions.googleapis.com 200
+[debug] [2025-11-07T09:39:45.682Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-11-07T09:39:45.688Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/identitytoolkit.googleapis.com 200
+[debug] [2025-11-07T09:39:45.689Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/identitytoolkit.googleapis.com [omitted]
+[debug] [2025-11-07T09:39:45.702Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/storage.googleapis.com 200
+[debug] [2025-11-07T09:39:45.702Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/storage.googleapis.com [omitted]
+[debug] [2025-11-07T09:39:45.711Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/identitytoolkit.googleapis.com 200
+[debug] [2025-11-07T09:39:45.711Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/identitytoolkit.googleapis.com [omitted]
+[debug] [2025-11-07T09:39:45.719Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/storage.googleapis.com 200
+[debug] [2025-11-07T09:39:45.719Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/storage.googleapis.com [omitted]
+[debug] [2025-11-07T09:39:45.729Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firestore.googleapis.com 200
+[debug] [2025-11-07T09:39:45.729Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/koss-67834/services/firestore.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-07T09:39:45.736Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-07T09:39:45.736Z] > authorizing via signed-in user (jongha0315@kookmin.ac.kr)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-11-07T09:39:45.737Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-11-07T09:39:45.737Z] > authorizing via signed-in user (jongha0315@kookmin.ac.kr)

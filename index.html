@@ -1,14 +1,45 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Chat Story</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <div id="app">
+        <section id="character-selection" class="screen">
+            <div class="header-title">범인 찾기</div>
+            <div class="character-list">
+                <div class="character-card" data-character="character1">
+                    <img src="이빼로 (2).png" alt="이빼로" class="profile-image">
+                    <p class="profile-name">이빼로</p>
+                    <button class="chat-button">대화하기</button>
+                </div>
+                <div class="character-card" data-character="character2">
+                    <img src="김코스 (2).png" alt="김코스" class="profile-image">
+                    <p class="profile-name">김코스</p>
+                    <button class="chat-button">대화하기</button>
+                </div>
+                <div class="character-card" data-character="character3">
+                    <img src="https://via.placeholder.com/200x250" alt="서밀크" class="profile-image">
+                    <p class="profile-name">서밀크</p>
+                    <button class="chat-button">대화하기</button>
+                </div>
+                <div class="character-card" data-character="character4">
+                    <img src="https://via.placeholder.com/200x250" alt="강피자" class="profile-image">
+                    <p class="profile-name">강피자</p>
+                    <button class="chat-button">대화하기</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Image Zoom Modal -->
+        <div id="image-modal" class="modal">
+            <span class="close-modal">&times;</span>
+            <img class="modal-content" id="zoomed-image">
+        </div>
+    </div>
+    <script src="main.js"></script>
 </body>
 </html>
